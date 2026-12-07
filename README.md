@@ -1,72 +1,66 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=120&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img alt="Luis Felipe Maia da Costa. Software Engineer — FATEC Mauá | Java, Spring, Linux & AI." src="assets/banner-dark.png" width="100%">
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=89CFF0&size=35&center=true&vCenter=true&width=1000&lines=Welcome%2C+visitor!;I'm+Luis+Felipe+Maia+da+Costa;I'm+20+years+old;Living+in+S%C3%A3o+Paulo%2C+Brazil;Studying+Software+Development;Nice+to+meet+you%2C+friend!+:%29)](https://git.io/typing-svg) 
+<p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/luisfmaiadc/luisfmaiadc/blob/main/README.pt-BR.md">Português</a></sub></p>
 
-###
+Software Engineer at **Banco BV** and **Multiplatform Software Development** student at **FATEC Mauá**, focused on **Java**, **Spring ecosystem**, **system integrations**, and **high-volume data processing**.
 
-<h2 align="left">Languages & Frameworks</h2>
+In production, I build and maintain REST APIs, microservices, and enterprise integrations in a banking environment — including leading a **Spring Batch** migration that internalized over **2 million documents**, alongside observability and relational database tuning.
 
-###
+**Now:** diving deep into **Linux** (*Linux Admin* at Linux Tips) to master the infrastructure layer where applications run, with my next milestones set on **AWS** certification and evolving into **Full Stack** development with **Angular**.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://camel.apache.org/_/img/logo-d-a567cee6fa.svg" height="40" alt="apachecamel logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-</div>
-
-###
-
-<h2 align="left">Development Tools</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/apachemaven/C71A36" height="40" alt="apachemaven logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg" height="40" alt="bitbucket logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" height="40" alt="confluence logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo"  />
-</div>
 <br>
 
-###
+### Tools
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luisfmaiadc&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=nord&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=luisfmaiadc&locale=en&mode=weekly&theme=nord&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luisfmaiadc&radius=16&theme=nord&area=true&order=5&hide_border=false&hide_title=false" height="300" alt="activity-graph graph"  />
-</div>
+<table>
+  <tr><td><b>Languages</b></td><td>Java &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Back-end &amp; Integration</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Batch &nbsp;/&nbsp; Spring Cloud &nbsp;/&nbsp; Apache Camel (DSL) &nbsp;/&nbsp; JDBI &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT</td></tr>
+  <tr><td><b>Messaging</b></td><td>Google Cloud Pub/Sub</td></tr>
+  <tr><td><b>Databases</b></td><td>Oracle &nbsp;/&nbsp; SQL Server &nbsp;/&nbsp; MySQL &nbsp;/&nbsp; PostgreSQL &nbsp;/&nbsp; Sybase &nbsp;/&nbsp; Flyway</td></tr>
+  <tr><td><b>Observability &amp; CI/CD</b></td><td>Dynatrace &nbsp;/&nbsp; Datadog &nbsp;/&nbsp; Kibana &nbsp;/&nbsp; Jenkins &nbsp;/&nbsp; GitHub Actions</td></tr>
+  <tr><td><b>AI &amp; Tooling</b></td><td>Gemini Code Assist &nbsp;/&nbsp; Cursor &nbsp;/&nbsp; Antigravity &nbsp;/&nbsp; Multi-Agent Workflows</td></tr>
+  <tr><td><b>Tools &amp; Workflow</b></td><td>Docker &nbsp;/&nbsp; Maven &nbsp;/&nbsp; Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; Jira &nbsp;/&nbsp; Confluence &nbsp;/&nbsp; IntelliJ IDEA</td></tr>
+</table>
 
-###
+<br>
+
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luisfmaiadc/sbatch-partitioner-score-update"><b>Spring Batch · High-Throughput Pipelines</b></a> · <a href="https://github.com/luisfmaiadc/sbatch-async-rest-order-enrichment">async REST</a><br>
+      <sub>Batch processing patterns focused on throughput: 8-thread local partitioning over 1M records (~5x faster) and async REST enrichment with JDBI (&gt;9x faster).</sub><br><br>
+      <code>Java 25</code> <code>Spring Boot 4</code> <code>Spring Batch 6</code> <code>JDBI</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luisfmaiadc/pom-base-course-management-system"><b>Course Management · Microservices</b></a> · <a href="https://github.com/luisfmaiadc/sboot-cms-api-gateway">gateway</a> · <a href="https://github.com/luisfmaiadc/sboot-cms-service-discovery">discovery</a><br>
+      <sub>Distributed microservices ecosystem (Course, Student &amp; Teacher services) with isolated PostgreSQL databases, Flyway migrations, Eureka discovery, and JWT role-based auth.</sub><br><br>
+      <code>Java 21</code> <code>Spring Boot</code> <code>Spring Cloud</code> <code>PostgreSQL</code> <code>Flyway</code> <code>JWT</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luisfmaiadc/multi-agent-system"><b>Multi-Agent System · Dev Workflow</b></a><br>
+      <sub>Platform-agnostic multi-agent software development workflow (<code>@architect</code>, <code>@lead</code>, <code>@qa</code>) coordinated via versioned artifacts (<code>blueprint.md</code>, <code>backlog.md</code>) and Java/Spring skills.</sub><br><br>
+      <code>AI Engineering</code> <code>Multi-Agent</code> <code>Java / Spring</code> <code>Markdown</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luisfmaiadc/api-sboot-camel-vehicle"><b>Apache Camel · REST Orchestrator</b></a><br>
+      <sub>Integration and routing layer built with Apache Camel DSL to translate and orchestrate REST calls toward downstream JDBI microservices.</sub><br><br>
+      <code>Java</code> <code>Spring Boot</code> <code>Apache Camel</code> <code>REST</code>
+    </td>
+  </tr>
+</table>
+
+<sub>Also: <a href="https://github.com/luisfmaiadc/sbatch-employee-importer">employee importer</a> · <a href="https://github.com/luisfmaiadc/sbatch-ecommerce-catalog-aggregator">catalog aggregator</a> · <a href="https://github.com/luisfmaiadc/sbatch-pending-email-sender">pending email sender</a>
+
+<br>
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/luis-felipe-maia-da-costa/) &nbsp;·&nbsp; [GitHub](https://github.com/luisfmaiadc) &nbsp;·&nbsp; [E-mail](mailto:lf.mcosta23@gmail.com)
