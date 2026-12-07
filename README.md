@@ -12,8 +12,6 @@ In production, I build and maintain REST APIs, microservices, and enterprise int
 
 **Now:** diving deep into **Linux** (*Linux Admin* at Linux Tips) to master the infrastructure layer where applications run, with my next milestones set on **AWS** certification and evolving into **Full Stack** development with **Angular**.
 
-<br>
-
 ### Tools
 
 <table>
@@ -25,8 +23,6 @@ In production, I build and maintain REST APIs, microservices, and enterprise int
   <tr><td><b>AI &amp; Tooling</b></td><td>Gemini Code Assist &nbsp;/&nbsp; Cursor &nbsp;/&nbsp; Antigravity &nbsp;/&nbsp; Multi-Agent Workflows</td></tr>
   <tr><td><b>Tools &amp; Workflow</b></td><td>Docker &nbsp;/&nbsp; Maven &nbsp;/&nbsp; Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; Jira &nbsp;/&nbsp; Confluence &nbsp;/&nbsp; IntelliJ IDEA</td></tr>
 </table>
-
-<br>
 
 ### Selected work
 
@@ -57,9 +53,7 @@ In production, I build and maintain REST APIs, microservices, and enterprise int
   </tr>
 </table>
 
-<sub>Also: <a href="https://github.com/luisfmaiadc/sbatch-employee-importer">employee importer</a> · <a href="https://github.com/luisfmaiadc/sbatch-ecommerce-catalog-aggregator">catalog aggregator</a> · <a href="https://github.com/luisfmaiadc/sbatch-pending-email-sender">pending email sender</a>
-
-<br>
+<sub>Also: <a href="https://github.com/luisfmaiadc/sbatch-employee-importer">employee importer</a> · <a href="https://github.com/luisfmaiadc/sbatch-ecommerce-catalog-aggregator">catalog aggregator</a> · <a href="https://github.com/luisfmaiadc/sbatch-pending-email-sender">pending email sender</a></sub>
 
 ### Find me
 
